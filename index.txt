@@ -1,0 +1,27 @@
+ 
+Algorithm SentenceAnalysis
+    Input sentence
+    length ← 0
+    words ← 1
+    vowels ← 0
+
+    For each character c in sentence
+        length ← length + 1
+
+        If c = ' ' then
+            words ← words + 1
+        EndIf
+
+        If c in ['a','e','i','o','u','A','E','I','O','U'] then
+            vowels ← vowels + 1
+        EndIf
+
+        If c = '.' then
+            Break
+        EndIf
+    EndFor
+
+    Output "Length:", length
+    Output "Words:", words
+    Output "Vowels:", vowels
+EndAlgorithm
